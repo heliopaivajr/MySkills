@@ -18,6 +18,13 @@ claude-skills/
 ├── file-reading/            # Roteamento inteligente para leitura de qualquer tipo de arquivo
 ├── frontend-design/         # Interfaces web com design de alto nível
 ├── product-self-knowledge/  # Conhecimento atualizado sobre produtos Anthropic
+├── ui-ux-pro-max/           # Design intelligence: estilos, paletas, tipografia, UX guidelines
+│   ├── design/              # Decisões gerais de UI/UX, acessibilidade, layout responsivo
+│   ├── design-system/       # Sistema de design com tokens (primitivo → semântico → componente)
+│   ├── brand/               # Identidade de marca, voz, paleta e tipografia
+│   ├── ui-styling/          # Componentes React com shadcn/ui e Tailwind CSS
+│   ├── banner-design/       # Banners para redes sociais, anúncios e print
+│   └── slides/              # Apresentações HTML com Chart.js e design tokens
 └── README.md
 ```
 
@@ -48,6 +55,7 @@ As skills estão em: ./claude-skills/
 - Leitura de arquivos: ./claude-skills/file-reading/SKILL.md
 - Frontend: ./claude-skills/frontend-design/SKILL.md
 - Produtos Anthropic: ./claude-skills/product-self-knowledge/SKILL.md
+- UI/UX Pro Max: ./claude-skills/ui-ux-pro-max/SKILL.md
 ```
 
 ### 3. O Claude irá carregar a skill automaticamente quando necessário
@@ -66,6 +74,13 @@ As skills estão em: ./claude-skills/
 | `file-reading` | Ler qualquer tipo de arquivo enviado pelo usuário |
 | `frontend-design` | Criar interfaces web e componentes com design diferenciado |
 | `product-self-knowledge` | Consultar informações atualizadas sobre a API e produtos Anthropic |
+| `ui-ux-pro-max` | Design intelligence completo: estilos, paletas, tipografia, sistemas de design |
+| `ui-ux-pro-max/design` | Decisões de UI/UX, seleção de estilo, acessibilidade, layout responsivo |
+| `ui-ux-pro-max/design-system` | Criar sistemas de design com tokens em camadas (primitivo → semântico → componente) |
+| `ui-ux-pro-max/brand` | Voz de marca, identidade visual, paleta, tipografia e auditoria de assets |
+| `ui-ux-pro-max/ui-styling` | Componentes React acessíveis com shadcn/ui e Tailwind CSS |
+| `ui-ux-pro-max/banner-design` | Banners para redes sociais, anúncios digitais e print |
+| `ui-ux-pro-max/slides` | Apresentações HTML estratégicas com Chart.js e design tokens |
 
 ---
 
