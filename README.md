@@ -18,6 +18,7 @@ claude-skills/
 ├── file-reading/            # Roteamento inteligente para leitura de qualquer tipo de arquivo
 ├── frontend-design/         # Interfaces web com design de alto nível
 ├── product-self-knowledge/  # Conhecimento atualizado sobre produtos Anthropic
+├── linkedin-mcp/            # Integração com LinkedIn via MCP
 └── README.md
 ```
 
@@ -66,6 +67,7 @@ As skills estão em: ./claude-skills/
 | `file-reading` | Ler qualquer tipo de arquivo enviado pelo usuário |
 | `frontend-design` | Criar interfaces web e componentes com design diferenciado |
 | `product-self-knowledge` | Consultar informações atualizadas sobre a API e produtos Anthropic |
+| `linkedin-mcp` | Integração com LinkedIn via MCP (buscar perfis, postar, etc.) |
 
 ---
 
