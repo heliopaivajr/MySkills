@@ -10,6 +10,7 @@ Cada skill é uma pasta com um arquivo `SKILL.md` que instrui o Claude sobre com
 
 ```
 claude-skills/
+├── civil-skills/            # Cálculos e projetos de engenharia civil
 ├── docx/                    # Criação e edição de documentos Word (.docx)
 ├── pdf/                     # Manipulação de PDFs (criar, mesclar, dividir, preencher)
 ├── pdf-reading/             # Leitura e extração de conteúdo de PDFs
@@ -40,6 +41,7 @@ No arquivo de configuração do Claude Code (`CLAUDE.md` ou `.claude/config`), a
 
 As skills estão em: ./claude-skills/
 
+- Engenharia Civil: ./claude-skills/civil-skills/SKILL.md
 - Documentos Word: ./claude-skills/docx/SKILL.md
 - PDFs: ./claude-skills/pdf/SKILL.md
 - Leitura de PDFs: ./claude-skills/pdf-reading/SKILL.md
@@ -58,6 +60,7 @@ As skills estão em: ./claude-skills/
 
 | Skill | Quando usar |
 |---|---|
+| `civil-skills` | Cálculos estruturais, fundações, hidráulica, geotecnia, pavimentação e normas (ABNT, ACI, Eurocode) |
 | `docx` | Criar/editar arquivos `.docx` com formatação profissional |
 | `pdf` | Criar, mesclar, dividir, assinar ou preencher PDFs |
 | `pdf-reading` | Extrair texto, tabelas ou imagens de PDFs |
